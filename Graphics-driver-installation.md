@@ -63,13 +63,11 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 ### Beta/Development driver
 
-#### Installation at your own risk!
+##### Installation at your own risk!
 ##
 #### AMD
 
-Arch:
-
-Build [mesa-git](https://aur.archlinux.org/packages/mesa-git/) & [llvm-svn](https://aur.archlinux.org/packages/llvm-svn/) with a [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers).
+Arch: Build [mesa-git](https://aur.archlinux.org/packages/mesa-git/) & [llvm-svn](https://aur.archlinux.org/packages/llvm-svn/) with a [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers).
 
 Ubuntu 18.04:
 ```
@@ -106,10 +104,10 @@ sudo apt update
 sudo apt install nvidia-driver-396
 ```
 ##
-#### Intel
+##### Intel
 
 Arch/Manjaro/Antergos:
--
+`-`
 
 Ubuntu 18.10:
 ```
