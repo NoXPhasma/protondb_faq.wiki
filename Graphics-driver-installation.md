@@ -27,17 +27,27 @@ sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
 
 Ubuntu 18.10:
+
+### Nvidia 396
+
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-396
+sudo apt install nvidia-driver-396
+```
+
+### Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-graphics-drivers-410
 ```
 
 Ubuntu 18.04:
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-driver-396
+sudo apt install nvidia-graphics-drivers-410
 ```
 ##
 #### Intel
@@ -85,6 +95,7 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ##
 #### Nvidia
 
+
 Arch/Manjaro/Antergos:
 ```
 -
@@ -94,14 +105,14 @@ Ubuntu 18.10:
 ```
 sudo add-apt-repository ppa:graphics-drivers/dev
 sudo apt update
-sudo apt install nvidia-driver-396
+sudo apt install nvidia-driver-410
 ```
 
 Ubuntu 18.04:
 ```
 sudo add-apt-repository ppa:graphics-drivers/dev
 sudo apt update
-sudo apt install nvidia-driver-396
+sudo apt install nvidia-driver-410
 ```
 ##
 ##### Intel
