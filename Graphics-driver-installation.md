@@ -1,4 +1,4 @@
-
+#### Stable driver
 #### AMD
 
 Arch/Manjaro/Antergos:
@@ -57,6 +57,71 @@ Ubuntu 18.04:
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt update
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
+##
+
+### Beta/Development driver
+
+#### Installation at your own risk!
+##
+#### AMD
+
+Arch:
+
+Build [mesa-git](https://aur.archlinux.org/packages/mesa-git/) & [llvm-svn](https://aur.archlinux.org/packages/llvm-svn/) with a [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers).
+
+Ubuntu 18.04:
+```
+sudo add-apt-repository ppa:oibaf/graphics-drivers
+sudo apt dist-upgrade
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
+Ubuntu 18.10
+
+```
+sudo add-apt-repository ppa:oibaf/graphics-drivers
+sudo apt update
+sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
+```
+##
+#### Nvidia
+
+Arch/Manjaro/Antergos:
+```
+-
+```
+
+Ubuntu 18.10:
+```
+sudo add-apt-repository ppa:graphics-drivers/dev
+sudo apt update
+sudo apt install nvidia-driver-396
+```
+
+Ubuntu 18.04:
+```
+sudo add-apt-repository ppa:graphics-drivers/dev
+sudo apt update
+sudo apt install nvidia-driver-396
+```
+##
+#### Intel
+
+Arch/Manjaro/Antergos:
+-
+
+Ubuntu 18.10:
+```
+sudo add-apt-repository ppa:oibaf/graphics-drivers
+sudo apt update
+sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
+```
+
+Ubuntu 18.04:
+```
+sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
 ##
