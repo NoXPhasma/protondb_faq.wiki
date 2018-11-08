@@ -1,5 +1,4 @@
 
-##
 #### AMD
 
 Arch/Manjaro/Antergos:
