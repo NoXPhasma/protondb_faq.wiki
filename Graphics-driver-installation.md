@@ -26,7 +26,7 @@ Arch/Manjaro/Antergos:
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
 
-Ubuntu 18.10:
+Ubuntu 18.04/18.10:
 
 ### Nvidia 396
 
@@ -43,12 +43,6 @@ sudo apt update
 sudo apt install nvidia-graphics-drivers-410
 ```
 
-Ubuntu 18.04:
-```
-sudo add-apt-repository ppa:graphics-drivers/ppa
-sudo apt update
-sudo apt install nvidia-graphics-drivers-410
-```
 ##
 #### Intel
 
@@ -101,19 +95,13 @@ Arch/Manjaro/Antergos:
 -
 ```
 
-Ubuntu 18.10:
+Ubuntu 18.04/18.10:
 ```
 sudo add-apt-repository ppa:graphics-drivers/dev
 sudo apt update
 sudo apt install nvidia-driver-410
 ```
 
-Ubuntu 18.04:
-```
-sudo add-apt-repository ppa:graphics-drivers/dev
-sudo apt update
-sudo apt install nvidia-driver-410
-```
 ##
 ##### Intel
 
