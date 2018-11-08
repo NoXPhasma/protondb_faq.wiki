@@ -1,8 +1,4 @@
-Note:
 
-- Currently we only cover stable drivers, if you need beta drivers, please contact the maintainer of your distribution on how to install them.
-
-- LLVM 7 or newer is requiered to fix the most graphic/rendering issues. If your distro still use LLVM 6 like Solus for example then tell them to update!
 ##
 #### AMD
 
