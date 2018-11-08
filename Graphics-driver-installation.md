@@ -1,6 +1,6 @@
 Note:
 
-- These are stable drivers if you want to use newer beta/devel drivers do it on your own!
+- Currently we only cover stable drivers, if you need beta driver, please contact the maintainer of your distribution how to install them.
 
 - LLVM 7 or newer is requiered to fix the most graphic/rendering issues. If your distro still use LLVM 6 like Solus for example then tell them to update!
 ##
