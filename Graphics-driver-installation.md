@@ -1,0 +1,72 @@
+Note:
+
+- These are stable drivers if you want to use newer beta/devel drivers do it on your own!
+
+- LLVM 7 or newer is requiered to fix the most graphic/rendering issues. If your distro still use LLVM 6 like Solus for example then tell them to update!
+##
+#### AMD
+
+Arch/Manjaro/Antergos:
+```
+sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools
+```
+
+Ubuntu 18.04:
+```
+sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+sudo apt update
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
+Ubuntu 18.10
+
+```
+sudo apt install mesa-utils
+sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
+```
+##
+#### Nvidia
+
+Arch/Manjaro/Antergos:
+```
+sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
+```
+
+Ubuntu 18.10:
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-396
+```
+
+Ubuntu 18.04:
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-driver-396
+```
+##
+#### Intel
+
+Arch/Manjaro/Antergos:
+```
+sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loader vulkan-tools
+```
+
+Ubuntu 18.10:
+```
+sudo apt install mesa-utils
+sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
+```
+
+Ubuntu 18.04:
+```
+sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+sudo apt update
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
+##
+To check if vulkan is working execute the command: `vulkaninfo`
+
+Here is an [Example](https://raw.githubusercontent.com/NoXPhasma/protondb_faq/master/VulkaninfoExample.png) how it should look.
+
+If you get: Cannot create Vulkan instance. Try to restart your PC. If the error still occur and you are really sure that all packages are installed, ask in our [Discord](https://discord.gg/uuwK9EV) for more help.
