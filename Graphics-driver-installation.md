@@ -106,7 +106,9 @@ sudo apt install nvidia-driver-396
 ##### Intel
 
 Arch/Manjaro/Antergos:
-`-`
+```
+-
+```
 
 Ubuntu 18.10:
 ```
