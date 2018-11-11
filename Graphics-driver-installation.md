@@ -99,7 +99,7 @@ Ubuntu 18.04/18.10:
 ```
 sudo add-apt-repository ppa:graphics-drivers/dev
 sudo apt update
-sudo apt install nvidia-driver-410
+sudo apt install nvidia-driver-396
 ```
 
 ##
