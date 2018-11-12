@@ -1,17 +1,37 @@
 #### Stable driver
 #### AMD
 
-Arch:
+Arch: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
+
+Mesa´s Vulkan Driver (Most popular)
+
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools
 ```
+AMD´s Vulkan Driver (Last built 11.13.2018)
+```
+sudo pacman -S lib32-vulkan-icd-loader wget
+wget https://github.com/CrackedCrafterz/AMDVLK-Arch/raw/master/amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
+wget https://github.com/CrackedCrafterz/AMDVLK-Arch/raw/master/lib32-amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
+sudo pacman -U ./amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz lib32-amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
+```
 
-Ubuntu 18.04:
+##
+Ubuntu 18.04: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
+
+Mesa´s Vulkan Driver (Most popular)
+
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt update
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
+AMD´s Vulkan Driver
+
+Install the Debian Package directly from AMD [here](https://github.com/GPUOpen-Drivers/AMDVLK/releases)
+
+
+
 Ubuntu 18.10
 
 ```
@@ -21,20 +41,21 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ##
 #### Nvidia
 
-Arch:
-### Nvidia 396
+Arch: Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support.
+
+##### Nvidia 396
 
 Install nvidia-vulkan, nvidia-vulkan-utils, lib32-nvidia-vulkan-utils from AUR
 
 
-### Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
+##### Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
+##
+Ubuntu 18.04/18.10: Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support
 
-Ubuntu 18.04/18.10:
-
-### Nvidia 396
+##### Nvidia 396
 
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
@@ -42,7 +63,7 @@ sudo apt update
 sudo apt install nvidia-driver-396
 ```
 
-### Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
+Nvidia 410 does not include [trasform feedback and stream support(https://github.com/doitsujin/dxvk/issues/695)!
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
@@ -91,15 +112,6 @@ Ubuntu 18.10
 sudo add-apt-repository ppa:oibaf/graphics-drivers
 sudo apt update
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
-```
-##
-#### Nvidia
-
-Ubuntu 18.04/18.10:
-```
-sudo add-apt-repository ppa:graphics-drivers/dev
-sudo apt update
-sudo apt install nvidia-driver-396
 ```
 
 ##
