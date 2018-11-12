@@ -1,7 +1,7 @@
 #### Stable driver
 #### AMD
 
-Arch/Manjaro/Antergos:
+Arch:
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools
 ```
@@ -21,7 +21,13 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ##
 #### Nvidia
 
-Arch/Manjaro/Antergos:
+Arch:
+### Nvidia 396
+
+Install nvidia-vulkan, nvidia-vulkan-utils, lib32-nvidia-vulkan-utils from AUR
+
+
+### Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
@@ -46,7 +52,7 @@ sudo apt install nvidia-graphics-drivers-410
 ##
 #### Intel
 
-Arch/Manjaro/Antergos:
+Arch:
 ```
 sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loader vulkan-tools
 ```
@@ -71,7 +77,7 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ##
 #### AMD
 
-Arch: Build [mesa-git](https://aur.archlinux.org/packages/mesa-git/) & [llvm-svn](https://aur.archlinux.org/packages/llvm-svn/) with a [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers).
+Arch: Install mesa-git from this [Repo](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) .
 
 Ubuntu 18.04:
 ```
@@ -89,12 +95,6 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ##
 #### Nvidia
 
-
-Arch/Manjaro/Antergos:
-```
--
-```
-
 Ubuntu 18.04/18.10:
 ```
 sudo add-apt-repository ppa:graphics-drivers/dev
@@ -105,9 +105,10 @@ sudo apt install nvidia-driver-396
 ##
 ##### Intel
 
-Arch/Manjaro/Antergos:
+Arch 
+
 ```
--
+Install mesa-git from this [Repo](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git)
 ```
 
 Ubuntu 18.10:
