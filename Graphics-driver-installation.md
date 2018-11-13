@@ -11,7 +11,13 @@ Mesa´s Vulkan Driver
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools
 ```
-AMD´s Vulkan Driver (Last built 11.13.2018 Version 2.0.61)
+AMD´s Vulkan Driver 
+
+There are two ways to get AMDVLK
+##
+#### Way 1: Build [amdvlk-git](https://aur.archlinux.org/packages/amdvlk-git/) & [lib32-amdvlk-git](https://aur.archlinux.org/packages/lib32-amdvlk-git/) from AUR
+##
+#### Way 2: Use our built packages (Last built 11.13.2018 Version 2.0.61)
 ```
 sudo pacman -S lib32-vulkan-icd-loader wget
 wget https://github.com/CrackedCrafterz/AMDVLK-Arch/raw/master/amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
