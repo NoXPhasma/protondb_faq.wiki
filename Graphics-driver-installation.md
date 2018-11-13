@@ -57,7 +57,7 @@ Arch: Here you can choose between version 396 & 410. We recommend 396 because it
 Install nvidia-vulkan, nvidia-vulkan-utils, lib32-nvidia-vulkan-utils from AUR
 
 
-##### Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
+##### Nvidia 410 does not include [trasform feedback and stream support!](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
@@ -72,7 +72,7 @@ sudo apt update
 sudo apt install nvidia-driver-396
 ```
 
-Nvidia 410 does not include [trasform feedback and stream support(https://github.com/doitsujin/dxvk/issues/695)!
+Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
