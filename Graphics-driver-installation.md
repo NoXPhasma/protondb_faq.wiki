@@ -6,7 +6,7 @@ If you cant decide between Mesa´s & AMD´s Vulkan Driver then watch some [RADV 
 
 Arch: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
 
-Mesa´s Vulkan Driver
+Mesa´s Vulkan Driver (Recommended)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools
@@ -28,7 +28,7 @@ sudo pacman -U ./amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz lib32-amdvlk-git-r52
 ##
 Ubuntu 18.04: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
 
-Mesa´s Vulkan Driver
+Mesa´s Vulkan Driver (Recommended)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
