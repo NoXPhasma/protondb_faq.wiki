@@ -1,4 +1,7 @@
 #### Stable driver
+
+If you cant decide between Mesa´s & AMD´s Vulkan Driver then watch some [RADV vs AMDVLK](https://www.phoronix.com/scan.php?page=search&q=AMDVLK) by Phoronix
+
 #### AMD
 
 Arch: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
