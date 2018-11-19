@@ -1,44 +1,21 @@
 #### Stable driver
 
-If you cant decide between Mesa´s & AMD´s Vulkan Driver then watch some [RADV vs AMDVLK](https://www.phoronix.com/scan.php?page=search&q=AMDVLK) by Phoronix
-
 #### AMD
 
-Arch: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
-
-Mesa´s Vulkan Driver (Recommended)
+Arch: 
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools
 ```
-AMD´s Vulkan Driver 
-
-There are two ways to get AMDVLK
-##
-#### Way 1: Build [amdvlk-git](https://aur.archlinux.org/packages/amdvlk-git/) & [lib32-amdvlk-git](https://aur.archlinux.org/packages/lib32-amdvlk-git/) from AUR
-##
-#### Way 2: Use our built packages (Last built 11.13.2018 Version 2.0.61)
-```
-sudo pacman -S lib32-vulkan-icd-loader wget
-wget https://github.com/CrackedCrafterz/AMDVLK-Arch/raw/master/amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
-wget https://github.com/CrackedCrafterz/AMDVLK-Arch/raw/master/lib32-amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
-sudo pacman -U ./amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz lib32-amdvlk-git-r52.4730177-1-x86_64.pkg.tar.xz
-```
 
 ##
-Ubuntu 18.04: Here you can choose between [Mesa`s](https://www.mesa3d.org) and [AMD´s Vulkan Driver](https://github.com/GPUOpen-Drivers/AMDVLK)
-
-Mesa´s Vulkan Driver (Recommended)
+Ubuntu 18.04: 
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt update
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-AMD´s Vulkan Driver
-
-Install the Debian Package directly from AMD [here](https://github.com/GPUOpen-Drivers/AMDVLK/releases)
-
 
 ##
 Ubuntu 18.10
