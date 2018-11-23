@@ -30,14 +30,17 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ##
 #### Nvidia
 
+Note: You need NVIDIA 410.xx  for the RTX 2000 Series
+##
+
 Arch: Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support.
 
-##### Nvidia 396
-
+- Nvidia 396
+```
 Install nvidia-vulkan, nvidia-vulkan-utils, lib32-nvidia-vulkan-utils from AUR
+```
 
-
-##### Nvidia 410 does not include [trasform feedback and stream support!](https://github.com/doitsujin/dxvk/issues/695)
+- Nvidia 410 does not include [trasform feedback and stream support!](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
