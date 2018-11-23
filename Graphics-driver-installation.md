@@ -81,51 +81,7 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
 ##
 
-### Beta/Development driver
 
-##### Installation at your own risk!
-##
-#### AMD
-
-Arch: Install mesa-git from this [Repo](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) .
-
-Ubuntu 18.04:
-```
-sudo add-apt-repository ppa:oibaf/graphics-drivers
-sudo apt dist-upgrade
-sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
-```
-Ubuntu 18.10
-
-```
-sudo add-apt-repository ppa:oibaf/graphics-drivers
-sudo apt update
-sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
-```
-
-##
-##### Intel
-
-Arch 
-
-```
-Install mesa-git from this [Repo](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git)
-```
-
-Ubuntu 18.10:
-```
-sudo add-apt-repository ppa:oibaf/graphics-drivers
-sudo apt update
-sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
-```
-
-Ubuntu 18.04:
-```
-sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
-sudo apt dist-upgrade
-sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
-```
-##
 To check if vulkan is working execute the command: `vulkaninfo`
 
 Here is an [Example](https://raw.githubusercontent.com/NoXPhasma/protondb_faq/master/VulkaninfoExample.png) how it should look.
