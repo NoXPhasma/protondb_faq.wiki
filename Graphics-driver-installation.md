@@ -1,7 +1,9 @@
 
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your gpu support vulkan in general! if not then [try to play the game without vulkan](https://github.com/NoXPhasma/protondb_faq#my-graphic-card-donsnt-support-vulkan-what-can-i-do-now)
 
-#### Stable driver Mesa/RADV
+#### Stable driver
+
+For AMD we use the vulkan driver "RADV" from Mesa.
 
 #### AMD
 
