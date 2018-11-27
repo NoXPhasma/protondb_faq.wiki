@@ -4,8 +4,8 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 #### Stable driver
 
 For AMD we use the vulkan driver "RADV" from Mesa.
-
-#### AMD
+<details><summary>AMD</summary>
+<p>
 
 Arch:
 
@@ -29,7 +29,11 @@ Ubuntu 18.10
 sudo apt install mesa-utils
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ```
-##
+</p>
+</details>
+
+<details><summary>Nvidia</summary>
+<p>
 #### Nvidia
 
 Note: You need NVIDIA 410.xx  for the RTX 2000 Series
@@ -63,9 +67,11 @@ sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-graphics-drivers-410
 ```
+</p>
+</details>
 
-##
-#### Intel
+<details><summary>Intel</summary>
+<p>
 
 Arch:
 ```
@@ -84,11 +90,14 @@ sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt update
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-##
+</p>
+</details>
 
+##
 
 To check if vulkan is working execute the command: `vulkaninfo`
 
 Here is an [Example](https://raw.githubusercontent.com/NoXPhasma/protondb_faq/master/VulkaninfoExample.png) how it should look.
 
-If you get: Cannot create Vulkan instance. Try to restart your PC. If the error still occur and you are really sure that all packages are installed, ask in our [Discord](https://discord.gg/uuwK9EV) for more help.
+If you get: Cannot create Vulkan instance. Try to restart your PC. If the error still occur and you are really sure that 
+all packages are installed, ask in our [Discord](https://discord.gg/uuwK9EV) for more help.
