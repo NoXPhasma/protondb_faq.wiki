@@ -34,7 +34,6 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 
 <details><summary>Nvidia</summary>
 <p>
-#### Nvidia
 
 Note: You need NVIDIA 410.xx  for the RTX 2000 Series
 ##
