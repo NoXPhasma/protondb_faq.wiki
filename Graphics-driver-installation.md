@@ -3,7 +3,7 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 
 #### Stable driver
 
-For AMD we use the vulkan driver "RADV" from Mesa.
+For AMD & Intel we use the vulkan driver "RADV" from Mesa.
 
 Click to expand
 
@@ -32,6 +32,7 @@ Ubuntu 18.10
 sudo apt install mesa-utils
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ```
+##
 </p>
 </details>
 
@@ -69,6 +70,7 @@ sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-graphics-drivers-410
 ```
+##
 </p>
 </details>
 
