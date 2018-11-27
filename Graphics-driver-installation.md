@@ -4,6 +4,9 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 #### Stable driver
 
 For AMD we use the vulkan driver "RADV" from Mesa.
+
+Click to expand
+
 <details><summary>AMD</summary>
 <p>
 
