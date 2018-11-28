@@ -1,11 +1,13 @@
-
+#### Check if your graphic card support´s the vulkan api
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your gpu support vulkan in general! if not then [try to play the game without vulkan](https://github.com/NoXPhasma/protondb_faq#my-graphic-card-donsnt-support-vulkan-what-can-i-do-now)
+##
+#### Installation
 
-#### Stable driver
+Note: If you have AMDGPU-Pro installed then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, he is not ready for gaming at this time. But [Alexander](https://github.com/Alexander88207) keep always an eye on this.
+
+## 
 
 For AMD & Intel we use the vulkan driver "RADV" from Mesa.
-
-If you have AMDGPU-Pro installed then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, he is not ready for gaming at this time. But [Alexander](https://github.com/Alexander88207) keep always an eye on this.
 
 Click to expand
 
