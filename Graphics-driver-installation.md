@@ -3,7 +3,7 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 ##
 #### Installation
 
-Note: If you have AMDGPU-Pro installed then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, he is not ready for gaming at this time. But [Alexander](https://github.com/Alexander88207) keep always an eye on this.
+Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, it is not ready for gaming at this time. But [Alexander](https://github.com/Alexander88207) keep always an eye on this.
 
 ## 
 
