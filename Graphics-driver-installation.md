@@ -10,7 +10,7 @@ Click to expand
 <details><summary>AMD</summary>
 <p>
 
-Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, it is not ready for gaming at this time. But [Alexander](https://github.com/Alexander88207) keep always an eye on this.
+Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, it is not recommended for gaming since most game manufacturers rely on mesa, for example: Life is Strange with amdgpu-pro is not playable at all.
 ##
 
 Arch:
