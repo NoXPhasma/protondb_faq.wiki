@@ -24,16 +24,20 @@ sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loa
 ##
 Ubuntu 18.04: 
 
-Stable: The Stable versions are too old use the unstable driver.
-
-Unstable: Mesa 19 & LLVM 8 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Stable: Mesa 18.3 & LLVM 7 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
+Unstable: Mesa 19 & LLVM ~8
 
+```
+sudo add-apt-repository ppa:paulo-miguel-dias/mesa
+sudo apt-get update
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
 ##
 Ubuntu 18.10
 
@@ -46,7 +50,7 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 Unstable Mesa 19 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
-sudo add-apt-repository ppa:oibaf/graphics-drivers
+sudo add-apt-repository ppa:paulo-miguel-dias/mesa
 sudo apt-get update
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ```
