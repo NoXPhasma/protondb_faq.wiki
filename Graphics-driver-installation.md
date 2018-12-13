@@ -3,7 +3,7 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 ##
 #### Installation
 
-For AMD & Intel we use the vulkan driver "RADV" from Mesa.
+For AMD & Intel we use the vulkan driver's from Mesa.
 
 Click to expand
 
@@ -15,11 +15,14 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 Arch:
 
-Stable Mesa 18.3 & LLVM 7 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+#### Stable Mesa 18.3 & LLVM 7 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
+#### Unstable: Mesa 19 & LLVM 8
+
+Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
 Ubuntu 18.04: 
