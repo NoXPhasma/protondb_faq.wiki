@@ -31,7 +31,7 @@ sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-Unstable: Mesa 19 & LLVM ~8
+Unstable: Mesa 19 & LLVM ~8 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
@@ -47,7 +47,7 @@ Stable Mesa 18.2.2 & LLVM 7 does not include [trasform feedback and stream suppo
 sudo apt install mesa-utils
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ```
-Unstable Mesa 19 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Unstable Mesa 19 & LLVM ~8 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
