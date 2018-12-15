@@ -15,7 +15,7 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 Arch:
 
-#### Stable Mesa 18.3 & LLVM 7 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+#### Stable Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
@@ -27,14 +27,14 @@ Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unoff
 ##
 Ubuntu 18.04: 
 
-Stable: Mesa 18.3 & LLVM 7 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-Unstable: Mesa 19 & LLVM ~8 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Unstable: Mesa 19 & LLVM ~8 with [tTransform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
@@ -44,13 +44,13 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ##
 Ubuntu 18.10
 
-Stable Mesa 18.2.2 & LLVM 7 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
+Stable Mesa 18.2.2 & LLVM 7 does not include [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)!
 
 ```
 sudo apt install mesa-utils
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ```
-Unstable Mesa 19 & LLVM ~8 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Unstable Mesa 19 & LLVM ~8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
@@ -69,7 +69,7 @@ Note: You need NVIDIA 410.xx  for the RTX 2000 Series
 
 Arch:
 
-Nvidia 415 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Nvidia 415 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
@@ -84,7 +84,7 @@ sudo apt update
 sudo apt install nvidia-driver-396
 ```
 
-Nvidia 410 does not include [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)!
+Nvidia 410 does not include [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)!
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
@@ -104,7 +104,7 @@ sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loade
 
 Ubuntu 18.10:
 
-Unstable Mesa 19 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Unstable Mesa 19 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:oibaf/graphics-drivers
@@ -115,7 +115,7 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 
 Ubuntu 18.04:
 
-Stable: Mesa 18.3 & LLVM 7 with [trasform feedback and stream support](https://github.com/doitsujin/dxvk/issues/695)
+Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
