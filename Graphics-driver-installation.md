@@ -34,7 +34,7 @@ sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-Unstable: Mesa 19 & LLVM ~8 with [tTransform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Unstable: Mesa 19 & LLVM ~8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
