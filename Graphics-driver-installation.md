@@ -25,7 +25,7 @@ sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loa
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
-Ubuntu 18.04: 
+Ubuntu 18.04/Linux Mint 19.x: 
 
 Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
@@ -74,7 +74,7 @@ Nvidia 415 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/69
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
 ##
-Ubuntu 18.04/18.10: Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support
+Ubuntu 18.04/18.10/Linux Mint 19.x: Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support
 
 ##### Nvidia 396
 
@@ -113,7 +113,7 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 
 ```
 
-Ubuntu 18.04:
+Ubuntu 18.04/Linux Mint 19.x:
 
 Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
