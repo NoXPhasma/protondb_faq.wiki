@@ -84,11 +84,11 @@ sudo apt update
 sudo apt install nvidia-driver-396
 ```
 
-Nvidia 410 does not include [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)!
+Nvidia 415 includes [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)!
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-graphics-drivers-410
+sudo apt install nvidia-graphics-drivers-415
 ```
 ##
 </p>
