@@ -13,7 +13,7 @@ Click to expand
 Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, it is not recommended for gaming since most game manufacturers rely on mesa, for example: [Life is Strange](https://media.discordapp.net/attachments/494827656236498985/516323363292053530/Bildschirmfoto_vom_2018-11-25_19-43-29.png) with amdgpu-pro is not playable at all.
 ##
 
-Arch:
+Arch/Manjaro:
 
 #### Stable Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
