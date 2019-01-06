@@ -1,7 +1,7 @@
-#### Check if your graphic card support´s the vulkan api
+## Check if your graphic card support´s the vulkan api
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your gpu support vulkan in general! if not then [try to play the game without vulkan](https://github.com/NoXPhasma/protondb_faq#my-graphic-card-donsnt-support-vulkan-what-can-i-do-now)
 ##
-#### Installation
+## Installation
 
 For AMD & Intel we use the vulkan driver's from Mesa.
 
@@ -126,7 +126,7 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 </details>
 
 ##
-
+## Check if vulkan works
 To check if vulkan is working execute the command: `vulkaninfo`
 
 Here is an [Example](https://raw.githubusercontent.com/NoXPhasma/protondb_faq/master/VulkaninfoExample.png) how it should look.
