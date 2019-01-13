@@ -42,7 +42,7 @@ sudo apt-get update
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
 ##
-Ubuntu 18.10
+## Ubuntu 18.10
 
 Stable Mesa 18.2.2 & LLVM 7 does not include [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)!
 
@@ -67,14 +67,15 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 Note: You need NVIDIA 410.xx  for the RTX 2000 Series
 ##
 
-Arch:
+## Arch:
 
 Nvidia 415 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
 ##
-Ubuntu 18.04 / 18.10 / Linux Mint 19.x: Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support
+## Ubuntu 18.04 / 18.10 / Linux Mint 19.x: 
+Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support
 
 ##### Nvidia 396
 
@@ -84,7 +85,7 @@ sudo apt update
 sudo apt install nvidia-driver-396
 ```
 
-Nvidia 415 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+#### Nvidia 415 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
@@ -97,12 +98,12 @@ sudo apt install nvidia-graphics-drivers-415
 <details><summary>Intel</summary>
 <p>
 
-Arch:
+## Arch:
 ```
 sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
 
-Ubuntu 18.10:
+## Ubuntu 18.10:
 
 Unstable Mesa 19 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
@@ -113,7 +114,7 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 
 ```
 
-Ubuntu 18.04 / Linux Mint 19.x:
+## Ubuntu 18.04 / Linux Mint 19.x:
 
 Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
