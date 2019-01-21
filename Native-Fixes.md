@@ -1,0 +1,11 @@
+Some native games needing on distros like Arch tweaks to run them.
+
+- Borderlands 2
+
+Arch: use "Steam Native"
+
+Solus: Startparameter: `-nostartupmovies -nomovies`
+
+- Torchlight 2
+
+Arch, Sabayon, Gentoo: Startparameter: `LD_PRELOAD=~/.local/share/Steam/ubuntu12_32/steam-runtime/amd64/usr/lib/x86_64-linux-gnu/libfontconfig.so.1 %command%`
