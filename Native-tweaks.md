@@ -12,4 +12,4 @@ Arch & Gentoo: Startparameter: `LD_PRELOAD=~/.local/share/Steam/ubuntu12_32/stea
 
 - Euro Truck Simulator 2
 
-Arch & Gentoo: Startparameter: `LD_PRELOAD=~/libsteam_api.so`
+Arch & Gentoo: Startparameter: `LD_PRELOAD=~/.steam/steam/steamapps/common/Euro\ Truck\ Simulator\ 2/bin/linux_x64/libsteam_api.so`
