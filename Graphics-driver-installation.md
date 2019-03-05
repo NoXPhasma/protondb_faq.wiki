@@ -15,7 +15,7 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 ## Arch/Manjaro:
 
- Stable Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
@@ -56,6 +56,17 @@ Unstable Mesa 19 & LLVM ~8 with [Transform feedback](https://github.com/doitsuji
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
 sudo apt-get update
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
+```
+
+##
+## Sabayon: 
+
+Stable: Mesa 19.0.0 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+
+Mesa is alrady installed on sabayon but you need to install the vulkan driver.
+
+```
+sudo equo i vulkan-loader --ask
 ```
 ##
 </p>
