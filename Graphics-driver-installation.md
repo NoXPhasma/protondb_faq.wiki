@@ -15,26 +15,26 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 ## Arch/Manjaro:
 
-Stable Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable Mesa 19 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
-Unstable: Mesa 19 & LLVM 8
+Unstable: Mesa 19+ & LLVM 8+
 
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
 ## Ubuntu 18.04 / Linux Mint 19.x: 
 
-Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable: Mesa 19 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-Unstable: Mesa 19 & LLVM ~8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Unstable: Mesa 19+ & LLVM 8+ with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
@@ -80,7 +80,7 @@ Note: You need NVIDIA 410.xx or newer  for the RTX 2000 Series
 
 ## Arch:
 
-Nvidia 415 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Nvidia 418 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
