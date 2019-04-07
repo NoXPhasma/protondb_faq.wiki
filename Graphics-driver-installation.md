@@ -31,6 +31,7 @@ Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsuji
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+sudo apt update
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
