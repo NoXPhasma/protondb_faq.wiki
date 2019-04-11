@@ -15,7 +15,7 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 ## Arch/Manjaro:
 
-Stable Mesa 19 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable Mesa 19+ & LLVM 8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
