@@ -27,7 +27,7 @@ Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unoff
 ##
 ## Ubuntu 18.04 / Linux Mint 19.x: 
 
-Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable: Mesa 19+ & LLVM 8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
