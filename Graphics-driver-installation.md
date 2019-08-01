@@ -81,7 +81,7 @@ Note: You need NVIDIA 410.xx or newer  for the RTX 2000 Series
 
 ## Arch:
 
-Nvidia 418 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Nvidia 418 and newer with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
