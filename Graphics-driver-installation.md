@@ -15,12 +15,12 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 ## Arch/Manjaro:
 
-Stable Mesa 19+ & LLVM 8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable Mesa & LLVM with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
-Unstable: Mesa 19+ & LLVM 8+
+Unstable: Mesa & LLVM
 
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
@@ -35,7 +35,7 @@ sudo apt update
 sudo apt dist-upgrade
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-Unstable: Mesa 19+ & LLVM 9 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Unstable: Mesa 19+ & LLVM 8+ with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
@@ -51,7 +51,7 @@ Stable Mesa 18.2.2 & LLVM 7 does not include [Transform feedback](https://github
 sudo apt install mesa-utils
 sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ```
-Unstable Mesa 19 & LLVM 9 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Unstable Mesa 19 or higher & LLVM 8 or higher with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
 ```
 sudo add-apt-repository ppa:paulo-miguel-dias/mesa
@@ -62,9 +62,9 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 ##
 ## Sabayon: 
 
-Stable: Mesa 19.0.0 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+Stable: Mesa & LLVM with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
-Mesa is alrady installed on sabayon but you need to install the vulkan driver.
+Mesa is alrady installed on sabayon but you need to install the vulkan loader.
 
 ```
 sudo equo i vulkan-loader --ask
