@@ -101,7 +101,7 @@ sudo apt install nvidia-driver-396
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-graphics-drivers 435
+sudo apt install nvidia-graphics-drivers-435
 ```
 ##
 </p>
