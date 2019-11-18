@@ -86,22 +86,22 @@ Nvidia 418 and newer with [Transform feedback](https://github.com/doitsujin/dxvk
 sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
 ##
-## Ubuntu 18.04 / 18.10 / Linux Mint 19.x: 
-Here you can choose between version 396 & 410. We recommend 396 because it have trasform feedback and stream support
+## Ubuntu 18.04 / 18.10 / 19.04 / Linux Mint 19.x: 
+We recommend 435 or 440
 
-##### Nvidia 396
+##### Nvidia 435
 
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-driver-396
+sudo apt install nvidia-driver-435
 ```
 
-#### Nvidia 435 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+#### Nvidia 440
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-graphics-drivers-435
+sudo apt install nvidia-graphics-drivers-440
 ```
 ##
 </p>
