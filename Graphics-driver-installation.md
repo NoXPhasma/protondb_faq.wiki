@@ -1,4 +1,4 @@
-## Check if your graphic card support's the vulkan api
+## Check if your graphic card support's the Vulkan api
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your GPU support Vulkan in general! if not then your game will be started without DXVK.
 ##
 ## Installation
