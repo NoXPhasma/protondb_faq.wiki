@@ -1,9 +1,9 @@
-## Check if your graphic card support´s the vulkan api
-Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your gpu support vulkan in general! if not then your game will be started without DXVK.
+## Check if your graphic card support's the vulkan api
+Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your GPU support Vulkan in general! if not then your game will be started without DXVK.
 ##
 ## Installation
 
-For AMD & Intel we use the vulkan driver's from Mesa.
+For AMD & Intel we use the Vulkan driver's from Mesa.
 
 Click to expand
 
@@ -64,7 +64,7 @@ sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
 
 Stable: Mesa & LLVM with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
-Mesa is alrady installed on sabayon but you need to install the vulkan loader.
+Mesa is already installed on sabayon but you need to install the Vulkan loader.
 
 ```
 sudo equo i vulkan-loader --ask
@@ -139,8 +139,8 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 </details>
 
 ##
-## Check if vulkan works
-To check if vulkan is working execute the command: `vulkaninfo`
+## Check if Vulkan works
+To check if Vulkan is working execute the command: `vulkaninfo`
 
 Here is an [Example](https://raw.githubusercontent.com/NoXPhasma/protondb_faq/master/VulkaninfoExample.png) how it should look.
 
