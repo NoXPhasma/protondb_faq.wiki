@@ -101,7 +101,7 @@ sudo apt install nvidia-driver-435
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-graphics-drivers-440
+sudo apt install nvidia-drivers-440
 ```
 ##
 </p>
