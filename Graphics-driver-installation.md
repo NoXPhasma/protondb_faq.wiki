@@ -25,6 +25,25 @@ Unstable: Mesa & LLVM
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
+## Ubuntu 19.10 or newer
+
+Enable 32 bit architecture (if you haven't already):
+```
+sudo dpkg --add-architecture i386 
+```
+
+Install support for 32-bit games:
+```
+sudo apt install libgl1-mesa-dri:i386
+```
+
+Install support for Vulkan API (will be functional only if you have a Vulkan capable GPU):
+```
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
+
+Reboot to apply changes.
+
 ## Ubuntu 18.04 / 18.10 / Linux Mint 19.x: 
 
 Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
