@@ -25,7 +25,7 @@ Unstable: Mesa & LLVM
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
-## Ubuntu 18.04 / Ubuntu 18.10 / Linux Mint 19.x: 
+## Ubuntu 18.04 / 18.10 / Linux Mint 19.x: 
 
 Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
 ```
