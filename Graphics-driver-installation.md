@@ -27,37 +27,36 @@ Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unoff
 ##
 ## Ubuntu 18.04 / Linux Mint 19.x: 
 
-Stable: Mesa 19+ & LLVM 8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
-
+Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
 ```
-sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
-sudo apt update
-sudo apt dist-upgrade
+sudo add-apt-repository ppa:kisak/kisak-mesa
+```
+
+Enable 32 bit architecture (if you haven't already):
+```
+sudo dpkg --add-architecture i386 
+```
+
+Upgrade your system:
+```
+sudo apt update && sudo apt upgrade
+```
+
+Install support for 32-bit games:
+```
+sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
+```
+
+Install support for Vulkan API (will be functional only if you have a Vulkan capable GPU):
+```
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
-Unstable: Mesa 19+ & LLVM 8+ with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 
-```
-sudo add-apt-repository ppa:paulo-miguel-dias/mesa
-sudo apt-get update
-sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
-```
-##
-## Ubuntu 18.10
+Reboot to apply changes.
 
-Stable Mesa 18.2.2 & LLVM 7 does not include [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)!
+_Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
-```
-sudo apt install mesa-utils
-sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
-```
-Unstable Mesa 19 or higher & LLVM 8 or higher with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
-
-```
-sudo add-apt-repository ppa:paulo-miguel-dias/mesa
-sudo apt-get update
-sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
-```
+_Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
 
 ##
 ## Sabayon: 
