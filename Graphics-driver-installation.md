@@ -2,7 +2,7 @@
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your GPU support Vulkan in general! if not then your game will not work with DXVK or vkd3d.
 
 ##
-## Installation
+## Table of contents
 - [AMD](#amd)
     - [Arch/Manjaro](#archmanjaro)
     - [Ubuntu 19.10 or newer](#ubuntu-1910-or-newer)
