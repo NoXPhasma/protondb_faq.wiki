@@ -1,4 +1,4 @@
-## Check if your graphic card supports the Vulkan api
+## Check if your graphic card supports the Vulkan API
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your GPU support Vulkan in general! if not then your game will not work with DXVK or vkd3d.
 
 ##
