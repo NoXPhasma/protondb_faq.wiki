@@ -4,8 +4,18 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 ##
 ## Installation
 - [AMD](#amd)
+    - [Arch/Manjaro](#archmanjaro)
+    - [Ubuntu 19.10 or newer](#ubuntu-1910-or-newer)
+    - [Ubuntu 18.04 / 18.10 / Linux Mint 19.x](#ubuntu-1804--1810--linux-mint-19x)
+    - [Sabayon](#sabayon)
 - [NVIDIA](#nvidia)
+    - [Arch](#arch)
+    - [Ubuntu 18.04 / 18.10 / 19.04 / Linux Mint 19.x](#ubuntu-1804--1810--1904--linux-mint-19x)
 - [INTEL](#intel)
+    - [Arch](#arch-1)
+    - [Ubuntu 18.10](#ubuntu-1810)
+    - [Ubuntu 18.04 / Linux Mint 19.x](#ubuntu-1804--linux-mint-19x)
+- [Check if Vulkan works](#check-if-vulkan-works)
 
 #
 # AMD
