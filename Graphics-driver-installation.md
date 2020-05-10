@@ -1,13 +1,14 @@
 ## Check if your graphic card supports the Vulkan api
 Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if your GPU support Vulkan in general! if not then your game will be started without DXVK.
+
 ##
 ## Installation
+- [AMD](#amd)
+- [NVIDIA](#nvidia)
+- [INTEL](#intel)
 
-For AMD & Intel we use the Vulkan driver's from Mesa.
-
-Click to expand
-
-<details><summary>AMD</summary>
+#
+# AMD
 <p>
 
 Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-install.readthedocs.io/en/latest/install-installing.html#uninstalling-the-amdgpu-graphics-stack) that driver, it is not recommended for gaming since most game manufacturers rely on mesa, for example: [Life is Strange](https://media.discordapp.net/attachments/494827656236498985/516323363292053530/Bildschirmfoto_vom_2018-11-25_19-43-29.png) with amdgpu-pro is not playable at all.
@@ -25,7 +26,7 @@ Unstable: Mesa & LLVM
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
-## Ubuntu 19.10 or newer:
+##Ubuntu 19.10 or newer:
 
 Enable 32 bit architecture (if you haven't already):
 ```
@@ -89,9 +90,8 @@ sudo equo i vulkan-loader --ask
 ```
 ##
 </p>
-</details>
 
-<details><summary>Nvidia</summary>
+# Nvidia
 <p>
 
 Note: You need NVIDIA 410.xx or newer  for the RTX 2000 Series
@@ -123,9 +123,8 @@ sudo apt install nvidia-drivers-440
 ```
 ##
 </p>
-</details>
 
-<details><summary>Intel</summary>
+# Intel
 <p>
 
 ## Arch:
@@ -154,7 +153,6 @@ sudo apt update
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
 </p>
-</details>
 
 ##
 ## Check if Vulkan works
