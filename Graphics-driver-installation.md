@@ -115,7 +115,7 @@ sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
 ```
 ##
 ## Ubuntu 18.04 / 18.10 / 19.04 / Linux Mint 19.x: 
-We recommend 435 or 440
+We recommend 440 or 450
 
 ##### Nvidia 435
 
@@ -130,6 +130,13 @@ sudo apt install nvidia-driver-435
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-drivers-440
+```
+
+#### Nvidia 450
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-drivers-450
 ```
 ##
 </p>
