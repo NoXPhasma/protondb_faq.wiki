@@ -5,7 +5,7 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 ## Table of contents
 - [AMD](#amd)
     - [Arch/Manjaro](#archmanjaro)
-    - [Ubuntu 19.10 or newer](#ubuntu-1910-or-newer)
+    - [Ubuntu 19.10 or newer / Linux Mint 20.x](#ubuntu-1910-or-newer--linux-mint-20x)
     - [Ubuntu 18.04 / 18.10 / Linux Mint 19.x](#ubuntu-1804--1810--linux-mint-19x)
     - [Sabayon](#sabayon)
 - [NVIDIA](#nvidia)
