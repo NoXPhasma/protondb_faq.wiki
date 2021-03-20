@@ -36,7 +36,7 @@ Unstable: Mesa & LLVM
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
-## Ubuntu 19.10 or newer:
+## Ubuntu 19.10 or newer / Linux Mint 20.x:
 
 Enable 32 bit architecture (if you haven't already):
 ```
