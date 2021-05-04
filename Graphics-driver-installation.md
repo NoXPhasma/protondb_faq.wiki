@@ -111,7 +111,7 @@ Note: You need NVIDIA 410.xx or newer  for the RTX 2000 Series
 
 Nvidia 418 and newer with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
 ```
-sudo pacman -S lib32-nvidia-utils lib32-opencl lib32-nvidia nvidia nvidia-utils
+sudo pacman -S lib32-nvidia-utils lib32-opencl-nvidia lib32-nvidia nvidia nvidia-utils
 ```
 ##
 ## Ubuntu 18.04 / 18.10 / 19.04 / Linux Mint 19.x: 
