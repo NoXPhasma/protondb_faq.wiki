@@ -173,8 +173,7 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 ##
 ## Check if Vulkan works
-To check if Vulkan is working execute the command: `vulkaninfo`. 
-`vulkaninfo` is part of the package `vulkan-tools`, which is in the repositories of most recent distributions. 
+To check if Vulkan is working execute the command: `vulkaninfo`, which is part of the package `vulkan-tools` in the repositories of most recent distributions. 
 
 Here is an [Example](https://raw.githubusercontent.com/NoXPhasma/protondb_faq/master/VulkaninfoExample.png) how it should look.
 
