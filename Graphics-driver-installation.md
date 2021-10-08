@@ -10,7 +10,7 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
     - [Sabayon](#sabayon)
 - [NVIDIA](#nvidia)
     - [Arch](#arch)
-    - [Ubuntu 18.04 / 18.10 / 19.04 / Linux Mint 19.x](#ubuntu-1804--1810--1904--linux-mint-19x)
+    - [Ubuntu 18.04 / 20.04 / Linux Mint 19.x / 20.x](#ubuntu-1804--2004--linux-mint-19x--20x)
 - [INTEL](#intel)
     - [Arch](#arch-1)
     - [Ubuntu 18.10](#ubuntu-1810)
