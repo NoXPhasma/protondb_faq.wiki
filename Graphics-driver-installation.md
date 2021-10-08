@@ -114,29 +114,21 @@ Nvidia 418 and newer with [Transform feedback](https://github.com/doitsujin/dxvk
 sudo pacman -S lib32-nvidia-utils lib32-opencl-nvidia opencl-nvidia nvidia nvidia-utils
 ```
 ##
-## Ubuntu 18.04 / 18.10 / 19.04 / Linux Mint 19.x: 
-We recommend 440 or 450
+## Ubuntu 18.04 / 20.04 / Linux Mint 19.x / 20.x: 
+We recommend 460 or 470
 
-##### Nvidia 435
-
+#### Nvidia 460
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-driver-435
+sudo apt install nvidia-driver-460
 ```
 
-#### Nvidia 440
+#### Nvidia 470
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-driver-440
-```
-
-#### Nvidia 450
-```
-sudo add-apt-repository ppa:graphics-drivers/ppa
-sudo apt update
-sudo apt install nvidia-driver-450
+sudo apt install nvidia-driver-470
 ```
 ##
 </p>
