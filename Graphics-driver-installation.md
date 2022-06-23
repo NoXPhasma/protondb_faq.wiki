@@ -5,15 +5,14 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 ## Table of contents
 - [AMD](#amd)
     - [Arch/Manjaro](#archmanjaro)
-    - [Ubuntu 19.10 or newer / Linux Mint 20.x](#ubuntu-1910-or-newer--linux-mint-20x)
-    - [Ubuntu 18.04 / 18.10 / Linux Mint 19.x](#ubuntu-1804--1810--linux-mint-19x)
+    - [Ubuntu 20.04 or newer / Linux Mint 20.x](#ubuntu-2004-or-newer--linux-mint-20x)
+    - [Ubuntu 18.04 / Linux Mint 19.x](#ubuntu-1804--linux-mint-19x)
     - [Sabayon](#sabayon)
 - [NVIDIA](#nvidia)
     - [Arch](#arch)
     - [Ubuntu 18.04 / 20.04 / Linux Mint 19.x / 20.x](#ubuntu-1804--2004--linux-mint-19x--20x)
 - [INTEL](#intel)
     - [Arch](#arch-1)
-    - [Ubuntu 18.10](#ubuntu-1810)
     - [Ubuntu 18.04 / Linux Mint 19.x](#ubuntu-1804--linux-mint-19x)
 - [Check if Vulkan works](#check-if-vulkan-works)
 
@@ -36,7 +35,7 @@ Unstable: Mesa & LLVM
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
-## Ubuntu 19.10 or newer / Linux Mint 20.x:
+## Ubuntu 20.04 or newer / Linux Mint 20.x:
 
 Enable 32 bit architecture (if you haven't already):
 ```
@@ -55,7 +54,7 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 Reboot to apply changes.
 
-## Ubuntu 18.04 / 18.10 / Linux Mint 19.x: 
+## Ubuntu 18.04 / Linux Mint 19.x: 
 
 Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
 ```
@@ -115,20 +114,20 @@ sudo pacman -S lib32-nvidia-utils lib32-opencl-nvidia opencl-nvidia nvidia nvidi
 ```
 ##
 ## Ubuntu 18.04 / 20.04 / Linux Mint 19.x / 20.x: 
-We recommend 460 or 470
-
-#### Nvidia 460
-```
-sudo add-apt-repository ppa:graphics-drivers/ppa
-sudo apt update
-sudo apt install nvidia-driver-460
-```
+We recommend 470 or 515
 
 #### Nvidia 470
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-driver-470
+```
+
+#### Nvidia 515
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-driver-515
 ```
 ##
 </p>
@@ -139,17 +138,6 @@ sudo apt install nvidia-driver-470
 ## Arch:
 ```
 sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
-```
-
-## Ubuntu 18.10:
-
-Unstable Mesa 19 & LLVM 8 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
-
-```
-sudo add-apt-repository ppa:oibaf/graphics-drivers
-sudo apt-get update
-sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-utils
-
 ```
 
 ## Ubuntu 18.04 / Linux Mint 19.x:
