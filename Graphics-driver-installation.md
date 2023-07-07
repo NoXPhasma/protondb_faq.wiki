@@ -25,8 +25,18 @@ Note: If you have AMDGPU-Pro installed, then please [uninstall](https://amdgpu-i
 
 ## Arch/Manjaro:
 
-Stable Mesa & LLVM with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+For 32bit support you'll need to enable the multilib repository.
 
+To enable the multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
+
+```
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+
+Then upgrade the system sudo pacman -Syu.
+
+Now install the driver and dependencies:
 ```
 sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
@@ -108,7 +118,18 @@ Note: You need NVIDIA 410.xx or newer  for the RTX 2000 Series
 
 ## Arch:
 
-Nvidia 418 and newer with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
+For 32bit support you'll need to enable the multilib repository.
+
+To enable the multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
+
+```
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+
+Then upgrade the system sudo pacman -Syu.
+
+Now install the nvidia drivers
 ```
 sudo pacman -S lib32-nvidia-utils lib32-opencl-nvidia opencl-nvidia nvidia nvidia-utils
 ```
@@ -136,6 +157,18 @@ sudo apt install nvidia-driver-515
 <p>
 
 ## Arch:
+For 32bit support you'll need to enable the multilib repository.
+
+To enable the multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
+
+```
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+
+Then upgrade the system sudo pacman -Syu.
+
+Now install the drivers and dependencies:
 ```
 sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
