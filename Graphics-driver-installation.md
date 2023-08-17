@@ -92,10 +92,6 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
 
 Reboot to apply changes.
-
-_Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
-
-_Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
 ##
 </p>
 
@@ -144,6 +140,8 @@ sudo apt install nvidia-driver-525
 
 # Intel
 <p>
+
+_Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
 
 ## Arch/Manjaro:
 For 32bit support you'll need to enable the multilib repository.
