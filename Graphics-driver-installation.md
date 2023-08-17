@@ -124,14 +124,12 @@ We recommend 525 or 535
 
 #### Nvidia 535
 ```
-sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-driver-535
 ```
 
 #### Nvidia 525
 ```
-sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-driver-525
 ```
