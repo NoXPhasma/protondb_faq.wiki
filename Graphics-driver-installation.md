@@ -9,7 +9,7 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
     - [Ubuntu 20.04 / Linux Mint 20.x](#ubuntu-2004--linux-mint-20x)
 - [NVIDIA](#nvidia)
     - [Arch/Manjaro](#archmanjaro-1)
-    - [Ubuntu 20.04 / 22.04 / Linux Mint 20.x / 21.x](#ubuntu-1804--2004--linux-mint-19x--20x)
+    - [Ubuntu 20.04 / 22.04 / Linux Mint 20.x / 21.x](#ubuntu-2004--2204--linux-mint-20x--21x)
 - [INTEL](#intel)
     - [Arch/Manjaro](#archmanjaro-2)
     - [Ubuntu 22.04 / Linux Mint 21.x](#ubuntu-2204-or-newer--linux-mint-21x-1)
