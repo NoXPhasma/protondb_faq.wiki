@@ -7,7 +7,6 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
     - [Arch/Manjaro](#archmanjaro)
     - [Ubuntu 22.04 or newer / Linux Mint 21.x](#ubuntu-2204-or-newer--linux-mint-21x)
     - [Ubuntu 20.04 / Linux Mint 20.x](#ubuntu-2004--linux-mint-20x)
-    - [Sabayon](#sabayon)
 - [NVIDIA](#nvidia)
     - [Arch](#arch)
     - [Ubuntu 20.04 / 22.04 / Linux Mint 20.x / 21.x](#ubuntu-1804--2004--linux-mint-19x--20x)
@@ -97,17 +96,6 @@ Reboot to apply changes.
 _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 _Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
-
-##
-## Sabayon: 
-
-Stable: Mesa & LLVM with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
-
-Mesa is already installed on sabayon but you need to install the Vulkan loader.
-
-```
-sudo equo i vulkan-loader --ask
-```
 ##
 </p>
 
