@@ -5,15 +5,16 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
 ## Table of contents
 - [AMD](#amd)
     - [Arch/Manjaro](#archmanjaro)
-    - [Ubuntu 20.04 or newer / Linux Mint 20.x](#ubuntu-2004-or-newer--linux-mint-20x)
-    - [Ubuntu 18.04 / Linux Mint 19.x](#ubuntu-1804--linux-mint-19x)
+    - [Ubuntu 22.04 or newer / Linux Mint 21.x](#ubuntu-2204-or-newer--linux-mint-21x)
+    - [Ubuntu 20.04 / Linux Mint 20.x](#ubuntu-2004--linux-mint-20x)
     - [Sabayon](#sabayon)
 - [NVIDIA](#nvidia)
     - [Arch](#arch)
-    - [Ubuntu 18.04 / 20.04 / Linux Mint 19.x / 20.x](#ubuntu-1804--2004--linux-mint-19x--20x)
+    - [Ubuntu 20.04 / 22.04 / Linux Mint 20.x / 21.x](#ubuntu-1804--2004--linux-mint-19x--20x)
 - [INTEL](#intel)
     - [Arch](#arch-1)
-    - [Ubuntu 18.04 / Linux Mint 19.x](#ubuntu-1804--linux-mint-19x)
+    - [Ubuntu 22.04 / Linux Mint 21.x](#ubuntu-2204-or-newer--linux-mint-21x-1)
+    - [Ubuntu 20.04 / Linux Mint 20.x](#ubuntu-2004--linux-mint-20x-1)
 - [Check if Vulkan works](#check-if-vulkan-works)
 
 #
@@ -45,7 +46,7 @@ Unstable: Mesa & LLVM
 Add & install the 2 repo's [mesa-git](https://wiki.archlinux.org/index.php/unofficial_user_repositories#mesa-git) & [llvm-svn](https://wiki.archlinux.org/index.php/unofficial_user_repositories#llvm-svn)
 
 ##
-## Ubuntu 20.04 or newer / Linux Mint 20.x:
+## Ubuntu 22.04 or newer / Linux Mint 21.x:
 
 Enable 32 bit architecture (if you haven't already):
 ```
@@ -64,7 +65,7 @@ sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 Reboot to apply changes.
 
-## Ubuntu 18.04 / Linux Mint 19.x: 
+## Ubuntu 20.04 / Linux Mint 20.x: 
 
 Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
 ```
@@ -134,21 +135,21 @@ Now install the nvidia drivers
 sudo pacman -S lib32-nvidia-utils lib32-opencl-nvidia opencl-nvidia nvidia nvidia-utils
 ```
 ##
-## Ubuntu 18.04 / 20.04 / Linux Mint 19.x / 20.x: 
-We recommend 470 or 515
+## Ubuntu 20.04 / 22.04 / Linux Mint 20.x / 21.x: 
+We recommend 525 or 535
 
-#### Nvidia 470
+#### Nvidia 535
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-driver-470
+sudo apt install nvidia-driver-535
 ```
 
-#### Nvidia 515
+#### Nvidia 525
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-driver-515
+sudo apt install nvidia-driver-525
 ```
 ##
 </p>
@@ -172,16 +173,54 @@ Now install the drivers and dependencies:
 ```
 sudo pacman -S lib32-vulkan-intel vulkan-intel lib32-mesa lib32-vulkan-icd-loader vulkan-tools llvm lib32-llvm lib32-llvm-libs llvm-libs
 ```
+##
+## Ubuntu 22.04 or newer / Linux Mint 21.x:
 
-## Ubuntu 18.04 / Linux Mint 19.x:
-
-Stable: Mesa 18.3 & LLVM 7 with [Transform feedback](https://github.com/doitsujin/dxvk/issues/695)
-
+Enable 32 bit architecture (if you haven't already):
 ```
-sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
-sudo apt update
+sudo dpkg --add-architecture i386 
+```
+
+Install support for 32-bit games:
+```
+sudo apt install libgl1-mesa-dri:i386
+```
+
+Install support for Vulkan API (will be functional only if you have a Vulkan capable GPU):
+```
 sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 ```
+
+Reboot to apply changes.
+
+## Ubuntu 20.04 / Linux Mint 20.x: 
+
+Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa):
+```
+sudo add-apt-repository ppa:kisak/kisak-mesa
+```
+
+Enable 32 bit architecture (if you haven't already):
+```
+sudo dpkg --add-architecture i386 
+```
+
+Upgrade your system:
+```
+sudo apt update && sudo apt upgrade
+```
+
+Install support for 32-bit games:
+```
+sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
+```
+
+Install support for Vulkan API (will be functional only if you have a Vulkan capable GPU):
+```
+sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+```
+
+Reboot to apply changes.
 </p>
 
 ##
