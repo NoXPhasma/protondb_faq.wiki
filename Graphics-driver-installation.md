@@ -8,10 +8,10 @@ Please check [here](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) if
     - [Ubuntu 22.04 or newer / Linux Mint 21.x](#ubuntu-2204-or-newer--linux-mint-21x)
     - [Ubuntu 20.04 / Linux Mint 20.x](#ubuntu-2004--linux-mint-20x)
 - [NVIDIA](#nvidia)
-    - [Arch](#arch)
+    - [Arch/Manjaro](#archmanjaro-1)
     - [Ubuntu 20.04 / 22.04 / Linux Mint 20.x / 21.x](#ubuntu-1804--2004--linux-mint-19x--20x)
 - [INTEL](#intel)
-    - [Arch](#arch-1)
+    - [Arch/Manjaro](#archmanjaro-2)
     - [Ubuntu 22.04 / Linux Mint 21.x](#ubuntu-2204-or-newer--linux-mint-21x-1)
     - [Ubuntu 20.04 / Linux Mint 20.x](#ubuntu-2004--linux-mint-20x-1)
 - [Check if Vulkan works](#check-if-vulkan-works)
@@ -105,7 +105,7 @@ _Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee L
 Note: You need NVIDIA 410.xx or newer  for the RTX 2000 Series
 ##
 
-## Arch:
+## Arch/Manjaro:
 
 For 32bit support you'll need to enable the multilib repository.
 
@@ -145,7 +145,7 @@ sudo apt install nvidia-driver-525
 # Intel
 <p>
 
-## Arch:
+## Arch/Manjaro:
 For 32bit support you'll need to enable the multilib repository.
 
 To enable the multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
